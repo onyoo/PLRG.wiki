@@ -1,5 +1,5 @@
 To-do list:
 
--add resource rating (resource db column)
--add resource::show rating action
--add manditory resource rating comment/experience field
+-add resource rating (resource db column)\n
+-add resource::show rating action\n
+-add manditory resource rating comment/experience field\n
